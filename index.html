@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FFH4x - Control Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Canvas nền 4D -->
+  <canvas id="bgCanvas"></canvas>
+
+  <main class="card">
+    <header class="card-header">
+      <h1>Control Hub</h1>
+      <p class="admin">Admin: <strong>NGUYỄN Văn Phong 🥷🏻</strong></p>
+    </header>
+
+    <section class="controls">
+      <!-- Slider -->
+      <div class="control-row slider-row">
+        <label for="buffScreen">BUFF MÀN IOS: <span id="sliderValue">100</span></label>
+        <input id="buffScreen" type="range" min="0" max="200" value="100" />
+      </div>
+
+      <!-- Toggles -->
+      <div class="toggles">
+        <div class="toggle">
+          <input type="checkbox" id="buffFps" class="fn" data-name="BUFF FPS" />
+          <label for="buffFps">BUFF FPS 🥷🏻</label>
+        </div>
+
+        <div class="toggle">
+          <input type="checkbox" id="buffGame" class="fn" data-name="BUFF GAME" />
+          <label for="buffGame">BUFF GAME</label>
+        </div>
+
+        <div class="toggle">
+          <input type="checkbox" id="nheTam" class="fn" data-name="NHẸ TÂM V2" />
+          <label for="nheTam">NHẸ TÂM V2</label>
+        </div>
+
+        <div class="toggle">
+          <input type="checkbox" id="antiban" class="fn" data-name="antiban" />
+          <label for="antiban">antiban</label>
+        </div>
+
+        <div class="toggle">
+          <input type="checkbox" id="multi" class="fn" data-name="Bật tắt nhiều chức năng cùng lúc" />
+          <label for="multi">Bật/tắt nhiều chức năng cùng lúc</label>
+        </div>
+
+        <div class="toggle">
+          <input type="checkbox" id="dummy" class="fn" data-name="Nháp - Extra" />
+          <label for="dummy">NHẬP THÊM (Extra)</label>
+        </div>
+      </div>
+
+      <!-- Action buttons -->
+      <div class="actions">
+        <button id="toggleSelected" class="btn">Bật/Tắt đã chọn</button>
+        <button id="enableAll" class="btn outline">Bật tất cả</button>
+        <button id="disableAll" class="btn outline">Tắt tất cả</button>
+      </div>
+
+      <div class="log" id="log">
+        <p><em>Hoạt động sẽ hiển thị ở đây...</em></p>
+      </div>
+    </section>
+
+    <footer class="card-footer">
+      <small>Âm thanh bật/tắt được kích hoạt. Hiệu ứng 4D nền đang chạy.</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
